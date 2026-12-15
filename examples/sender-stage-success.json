@@ -4,7 +4,7 @@
   "activation": {
     "mode": "activate_immediate",
     "requested_time": null,
-    "activation_time": null
+    "activation_time": "1496739062:0"
   },
   "transport_params": [{
     "source_ip": "192.168.200.10",
